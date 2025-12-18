@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МеталТруб — Металлопрокат и трубы</title>
+    <meta name="description" content="Поставки металлопроката, труб и профилей для строительства и промышленности.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Back to Portfolio -->
+    <a href="/" class="back-to-portfolio" title="Вернуться в портфолио">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+        </svg>
+        <span data-i18n="back_btn">Портфолио</span>
+    </a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="#" class="logo">МЕТАЛТРУБ</a>
+            <nav class="nav">
+                <a href="#pipes" data-i18n="nav_pipes">Трубы</a>
+                <a href="#sheets" data-i18n="nav_sheets">Листовой металл</a>
+                <a href="#profiles" data-i18n="nav_profiles">Профили</a>
+                <a href="#stainless" data-i18n="nav_stainless">Нержавейка</a>
+                <a href="#contact" data-i18n="nav_contact">Контакты</a>
+            </nav>
+            <a href="tel:+74951234567" class="header-phone">+7 (495) 123-45-67</a>
+        </div>
+    </header>
+
+    <!-- Side Navigation -->
+    <nav class="side-nav">
+        <a href="#hero" class="side-dot active" data-section="hero"><span data-i18n="side_hero">Главная</span></a>
+        <a href="#pipes" class="side-dot" data-section="pipes"><span data-i18n="side_pipes">Трубы</span></a>
+        <a href="#sheets" class="side-dot" data-section="sheets"><span data-i18n="side_sheets">Листовой</span></a>
+        <a href="#profiles" class="side-dot" data-section="profiles"><span data-i18n="side_profiles">Профили</span></a>
+        <a href="#stainless" class="side-dot" data-section="stainless"><span
+                data-i18n="side_stainless">Нержавейка</span></a>
+        <a href="#contact" class="side-dot" data-section="contact"><span data-i18n="side_contact">Контакты</span></a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="fullscreen-section hero-section" id="hero" data-bg="images/factory.jpg">
+        <div class="section-bg"></div>
+        <div class="section-content">
+            <div class="hero-intro">
+                <span class="section-label" data-i18n="hero_label">Поставки металлопроката</span>
+                <h1>МеталТруб</h1>
+                <p class="hero-desc" data-i18n="hero_desc">Комплексные поставки металлопроката для строительства,
+                    машиностроения и
+                    промышленности. Работаем с 2005 года.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">18+</span>
+                        <span class="stat-label" data-i18n="stat_years">Лет на рынке</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">500+</span>
+                        <span class="stat-label" data-i18n="stat_clients">Клиентов</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">24ч</span>
+                        <span class="stat-label" data-i18n="stat_delivery">Доставка</span>
+                    </div>
+                </div>
+                <a href="#contact" class="btn-primary" data-i18n="btn_quote">Получить расчёт</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Pipes Section -->
+    <section class="fullscreen-section" id="pipes" data-bg="images/pipes.jpg">
+        <div class="section-bg"></div>
+        <div class="section-content">
+            <div class="section-text">
+                <span class="section-number">01</span>
+                <span class="section-label" data-i18n="pipes_label">Продукция</span>
+                <h2 data-i18n="pipes_title">Трубы стальные</h2>
+                <p data-i18n="pipes_desc">Поставляем трубы всех типоразмеров: бесшовные, электросварные, профильные.
+                    Сертифицированная
+                    продукция от ведущих производителей России и СНГ.</p>
+                <ul class="section-list">
+                    <li data-i18n="pipes_spec1">Диаметр от 10 до 1420 мм</li>
+                    <li data-i18n="pipes_spec2">Толщина стенки до 60 мм</li>
+                    <li data-i18n="pipes_spec3">Сталь: 09Г2С, 20, 17Г1С</li>
+                </ul>
+                <a href="#contact" class="btn-outline" data-i18n="btn_price">Запросить прайс →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sheets Section -->
+    <section class="fullscreen-section" id="sheets" data-bg="images/sheets.jpg">
+        <div class="section-bg"></div>
+        <div class="section-content">
+            <div class="section-text align-right">
+                <span class="section-number">02</span>
+                <span class="section-label" data-i18n="sheets_label">Продукция</span>
+                <h2 data-i18n="sheets_title">Листовой металл</h2>
+                <p data-i18n="sheets_desc">Горячекатаный и холоднокатаный листовой прокат. Рифлёный, оцинкованный и
+                    просечно-вытяжной лист.
+                    Резка в размер.</p>
+                <ul class="section-list">
+                    <li data-i18n="sheets_spec1">Толщина от 0.5 до 160 мм</li>
+                    <li data-i18n="sheets_spec2">Ширина до 2500 мм</li>
+                    <li data-i18n="sheets_spec3">Плазменная и газовая резка</li>
+                </ul>
+                <a href="#contact" class="btn-outline" data-i18n="btn_price">Запросить прайс →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profiles Section -->
+    <section class="fullscreen-section" id="profiles" data-bg="images/profiles.jpg">
+        <div class="section-bg"></div>
+        <div class="section-content">
+            <div class="section-text">
+                <span class="section-number">03</span>
+                <span class="section-label" data-i18n="profiles_label">Продукция</span>
+                <h2 data-i18n="profiles_title">Металлопрофиль</h2>
+                <p data-i18n="profiles_desc">Балки, швеллеры, уголки, арматура. Всё для строительства промышленных и
+                    гражданских объектов.
+                    Собственные складские запасы.</p>
+                <ul class="section-list">
+                    <li data-i18n="profiles_spec1">Балка двутавровая до №70</li>
+                    <li data-i18n="profiles_spec2">Швеллер до №40</li>
+                    <li data-i18n="profiles_spec3">Уголок до 200×200 мм</li>
+                </ul>
+                <a href="#contact" class="btn-outline" data-i18n="btn_price">Запросить прайс →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stainless Section -->
+    <section class="fullscreen-section" id="stainless" data-bg="images/stainless.jpg">
+        <div class="section-bg"></div>
+        <div class="section-content">
+            <div class="section-text align-right">
+                <span class="section-number">04</span>
+                <span class="section-label" data-i18n="stainless_label">Продукция</span>
+                <h2 data-i18n="stainless_title">Нержавеющая сталь</h2>
+                <p data-i18n="stainless_desc">Листы, трубы, круги из нержавеющей стали. Марки AISI 304, 316, 321.
+                    Подходит для пищевой и химической
+                    промышленности.</p>
+                <ul class="section-list">
+                    <li data-i18n="stainless_spec1">Марки: AISI 304, 316, 321</li>
+                    <li data-i18n="stainless_spec2">Зеркальная полировка</li>
+                    <li data-i18n="stainless_spec3">Сертификаты качества</li>
+                </ul>
+                <a href="#contact" class="btn-outline" data-i18n="btn_price">Запросить прайс →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="fullscreen-section contact-section" id="contact" data-bg="images/construction.jpg">
+        <div class="section-bg"></div>
+        <div class="section-content">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <span class="section-label" data-i18n="contact_label">Связаться с нами</span>
+                    <h2 data-i18n="contact_title">Получить расчёт</h2>
+                    <p data-i18n="contact_desc">Оставьте заявку и наш менеджер свяжется с вами в течение 30 минут для
+                        уточнения деталей.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-label" data-i18n="contact_phone_label">Телефон</span>
+                            <a href="tel:+74951234567" class="contact-value">+7 (495) 123-45-67</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:info@metaltub.ru" class="contact-value">info@metaltub.ru</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-label" data-i18n="contact_warehouse_label">Адрес склада</span>
+                            <span class="contact-value" data-i18n="contact_warehouse">Москва, Промзона "Северная"</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" data-placeholder-i18n="form_name_placeholder"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Телефон" data-placeholder-i18n="form_phone_placeholder" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Опишите вашу потребность..."
+                            data-placeholder-i18n="form_message_placeholder" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full" data-i18n="btn_submit">Отправить заявку</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <span class="logo">МЕТАЛТРУБ</span>
+            <span class="copyright" data-i18n="footer_rights">© 2025 МеталТруб. Все права защищены.</span>
+            <span class="credits" data-i18n="footer_dev">Разработано <a href="https://dev-dias.ru">dev.dias</a></span>
+        </div>
+    </footer>
+
+    <script src="../translations.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

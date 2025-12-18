@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUSTO — Итальянский ресторан</title>
+    <meta name="description"
+        content="Аутентичная итальянская кухня в самом сердце города. Бронирование столиков онлайн.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Back to Portfolio -->
+    <a href="/" class="back-to-portfolio" title="Вернуться в портфолио">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+        </svg>
+        <span>Портфолио</span>
+    </a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="#" class="logo">GUSTO</a>
+            <nav class="nav">
+                <a href="#menu">Меню</a>
+                <a href="#reservation">Бронирование</a>
+                <a href="#about">О нас</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+            <a href="tel:+78001234567" class="header-phone">+7 800 123-45-67</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>GUSTO</h1>
+                <p class="hero-tagline">Откройте для себя<br>вкусы настоящей<br>Италии</p>
+                <p class="hero-desc">Аутентичные рецепты, свежие ингредиенты и атмосфера, которая перенесёт вас в самое
+                    сердце Тосканы</p>
+                <div class="hero-buttons">
+                    <a href="#reservation" class="btn-primary">Забронировать стол</a>
+                    <a href="#menu" class="btn-outline">Смотреть меню</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/interior.png" alt="Интерьер ресторана GUSTO">
+                <div class="hero-badge">
+                    <span class="badge-text">С 2018 года</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Наше меню</span>
+                <h2>Кулинарные шедевры</h2>
+                <p class="section-desc">Аутентичные итальянские рецепты от шеф-повара Марко Беллини</p>
+            </div>
+
+            <!-- Menu Tabs -->
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="antipasti">Антипасти</button>
+                <button class="menu-tab" data-category="pasta">Паста</button>
+                <button class="menu-tab" data-category="pizza">Пицца</button>
+                <button class="menu-tab" data-category="secondi">Secondi</button>
+                <button class="menu-tab" data-category="dolci">Дольчи</button>
+            </div>
+
+            <!-- Menu Items Container -->
+            <div class="menu-items-container">
+
+                <!-- Antipasti -->
+                <div class="menu-category-items active" data-category="antipasti">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/bruschetta.png" alt="Брускетта">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Брускетта классика</h3>
+                                <span class="menu-item-price">490 ₽</span>
+                            </div>
+                            <p>Хрустящий хлеб с томатами, базиликом, чесноком и оливковым маслом extra virgin</p>
+                            <span class="menu-item-tag">Вегетарианское</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/carpaccio.png" alt="Карпаччо">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Карпаччо из говядины</h3>
+                                <span class="menu-item-price">890 ₽</span>
+                            </div>
+                            <p>Тонко нарезанная мраморная говядина с рукколой, пармезаном и трюфельным маслом</p>
+                            <span class="menu-item-tag popular">Хит</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/burrata.png" alt="Буррата">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Буррата с томатами</h3>
+                                <span class="menu-item-price">750 ₽</span>
+                            </div>
+                            <p>Свежая буррата, томаты черри, песто из базилика и кедровые орехи</p>
+                            <span class="menu-item-tag">Вегетарианское</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pasta -->
+                <div class="menu-category-items" data-category="pasta">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/carbonara.png" alt="Карбонара">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Спагетти Карбонара</h3>
+                                <span class="menu-item-price">890 ₽</span>
+                            </div>
+                            <p>Классический римский рецепт с гуанчале, яичным желтком и пекорино романо</p>
+                            <span class="menu-item-tag popular">Хит</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/bolognese.png" alt="Болоньезе">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Тальятелле Болоньезе</h3>
+                                <span class="menu-item-price">850 ₽</span>
+                            </div>
+                            <p>Домашняя паста с мясным рагу из говядины и свинины, томленым 4 часа</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/pesto.png" alt="Песто">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Пенне аль Песто</h3>
+                                <span class="menu-item-price">750 ₽</span>
+                            </div>
+                            <p>С соусом песто дженовезе из свежего базилика, кедровых орехов и пармезана</p>
+                            <span class="menu-item-tag">Вегетарианское</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/amatriciana.png" alt="Аматричана">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Букатини Аматричана</h3>
+                                <span class="menu-item-price">820 ₽</span>
+                            </div>
+                            <p>С томатами Сан-Марцано, гуанчале и пекорино романо</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizza -->
+                <div class="menu-category-items" data-category="pizza">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/margherita.png" alt="Маргарита">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Пицца Маргарита</h3>
+                                <span class="menu-item-price">650 ₽</span>
+                            </div>
+                            <p>Томатный соус Сан-Марцано, моцарелла фиор ди латте, свежий базилик</p>
+                            <span class="menu-item-tag">Классика</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/diavola.png" alt="Дьябола">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Пицца Дьябола</h3>
+                                <span class="menu-item-price">790 ₽</span>
+                            </div>
+                            <p>Острая салями, халапеньо, моцарелла и томатный соус</p>
+                            <span class="menu-item-tag spicy">🌶 Острое</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/quattro.png" alt="Кватро Формаджи">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Кватро Формаджи</h3>
+                                <span class="menu-item-price">850 ₽</span>
+                            </div>
+                            <p>Четыре сыра: моцарелла, горгонзола, пармезан и таледжио с мёдом</p>
+                            <span class="menu-item-tag popular">Хит</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secondi -->
+                <div class="menu-category-items" data-category="secondi">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/fiorentina.png" alt="Флорентийский стейк">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Флорентийский стейк</h3>
+                                <span class="menu-item-price">2 400 ₽</span>
+                            </div>
+                            <p>Стейк на кости из отборной говядины (700г), приготовленный на углях</p>
+                            <span class="menu-item-tag popular">Фирменное</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/ossobuco.png" alt="Оссобуко">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Оссобуко по-милански</h3>
+                                <span class="menu-item-price">1 850 ₽</span>
+                            </div>
+                            <p>Томлёная телячья голяшка с ризотто по-милански и гремолатой</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/branzino.png" alt="Бранзино">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Бранзино на гриле</h3>
+                                <span class="menu-item-price">1 450 ₽</span>
+                            </div>
+                            <p>Сибас с травами, каперсами, оливками и молодым картофелем</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dolci -->
+                <div class="menu-category-items" data-category="dolci">
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/tiramisu.png" alt="Тирамису">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Тирамису</h3>
+                                <span class="menu-item-price">450 ₽</span>
+                            </div>
+                            <p>Классический рецепт с маскарпоне, савоярди и эспрессо</p>
+                            <span class="menu-item-tag popular">Хит</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/pannacotta.png" alt="Панна Котта">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Панна Котта</h3>
+                                <span class="menu-item-price">390 ₽</span>
+                            </div>
+                            <p>Нежный сливочный десерт с ягодным соусом и свежими ягодами</p>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-image">
+                            <img src="images/cannoli.png" alt="Канноли">
+                        </div>
+                        <div class="menu-item-content">
+                            <div class="menu-item-header">
+                                <h3>Канноли Сицилиана</h3>
+                                <span class="menu-item-price">420 ₽</span>
+                            </div>
+                            <p>Хрустящие вафельные трубочки с кремом из рикотты и цукатами</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chef Quote -->
+    <section class="chef-section" id="about">
+        <div class="container">
+            <div class="chef-content">
+                <div class="chef-image">
+                    <img src="images/chef.png" alt="Шеф-повар Марко Беллини">
+                </div>
+                <div class="chef-text">
+                    <div class="chef-info">
+                        <span class="chef-name">Марко Беллини</span>
+                        <span class="chef-title">Шеф-повар</span>
+                    </div>
+                    <blockquote>
+                        "Кухня — это язык, на котором мы говорим с нашими гостями. В каждом блюде, в каждом вкусе мы
+                        стремимся передать эмоции и тепло итальянской культуры."
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interior Gallery -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Атмосфера</span>
+                <h2>Уют и комфорт</h2>
+                <p>Тёплый интерьер с элементами итальянского стиля создаёт идеальную атмосферу для семейного ужина или
+                    романтического вечера</p>
+            </div>
+            <div class="gallery-images">
+                <img src="images/interior.png" alt="Интерьер" class="gallery-main">
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation -->
+    <section class="reservation-section" id="reservation">
+        <div class="container">
+            <div class="reservation-content">
+                <div class="reservation-info">
+                    <span class="section-label">Бронирование</span>
+                    <h2>Забронируйте<br>ваш стол</h2>
+                    <p>Мы работаем ежедневно с 12:00 до 23:00. Для больших компаний рекомендуем бронировать заранее.</p>
+                    <div class="reservation-contacts">
+                        <a href="tel:+78001234567" class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span>+7 800 123-45-67</span>
+                        </a>
+                        <a href="#" class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span>ул. Тверская, 15, Москва</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="reservation-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Имя</label>
+                            <input type="text" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Телефон</label>
+                            <input type="tel" placeholder="+7 (___) ___-__-__" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Дата</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Время</label>
+                            <select required>
+                                <option value="">Выберите время</option>
+                                <option>12:00</option>
+                                <option>13:00</option>
+                                <option>14:00</option>
+                                <option>18:00</option>
+                                <option>19:00</option>
+                                <option>20:00</option>
+                                <option>21:00</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Количество гостей</label>
+                        <select required>
+                            <option value="">Выберите</option>
+                            <option>1 гость</option>
+                            <option>2 гостя</option>
+                            <option>3-4 гостя</option>
+                            <option>5-6 гостей</option>
+                            <option>Более 6 гостей</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary full">Забронировать</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">GUSTO</a>
+                    <p>Аутентичная итальянская кухня с 2018 года</p>
+                </div>
+                <div class="footer-nav">
+                    <div class="footer-col">
+                        <h4>Ресторан</h4>
+                        <a href="#menu">Меню</a>
+                        <a href="#reservation">Бронирование</a>
+                        <a href="#about">О нас</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Контакты</h4>
+                        <a href="tel:+78001234567">+7 800 123-45-67</a>
+                        <a href="mailto:info@gusto.ru">info@gusto.ru</a>
+                        <span>ул. Тверская, 15</span>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Следите за нами</h4>
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">TripAdvisor</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2025 GUSTO. Все права защищены.</span>
+                <span>Разработано <a href="https://dev-dias.ru">dev.dias</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
